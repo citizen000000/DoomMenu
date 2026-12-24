@@ -1,0 +1,4 @@
+web/engine.js + web/wasm.js: Chocolate Doom WebAssembly port by Cloudflare (GPL-2.0).
+  Source: https://github.com/cloudflare/doom-wasm (prebuilt files from https://silentspacemarine.com)
+web/wad.js: Freedoom: Phase 1 v0.13.0 (freedoom1.wad, gzip+base64, otherwise unmodified). BSD licence, see FREEDOOM-COPYING.txt.
+  https://freedoom.github.io

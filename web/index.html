@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>DOOM</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="top"><span class="brand">DOOM: SOURCE</span><span id="stat" class="mut"></span><span class="sp"></span><span>FPS <b id="fps">--</b></span></div>
+<div id="stage">
+  <canvas id="canvas" oncontextmenu="event.preventDefault()" tabindex="-1"></canvas>
+  <div id="start"><div class="big">CLICK TO START</div><div class="mut" id="msg">loads ~14 MB of game data from the package</div></div>
+  <div id="quit"><div class="big">YOU QUIT DOOM</div><div class="mut">Click <b>QUIT DOOM</b> (top-right) to return to Counter-Strike · click here to restart DOOM</div></div>
+</div>
+<div id="keys">
+  <span><b>W S</b> move</span><span><b>A D</b> strafe</span><span><b>MOUSE</b> turn (edge = spin)</span><span><b>SPACE</b> / <b>LMB</b> fire</span><span><b>E</b> use · respawn</span>
+  <span><b>SHIFT</b> run</span><span><b>TAB</b> map</span><span><b>1-7</b> weapons</span><span><b>ESC</b> menu</span><span><b>ENTER</b> select</span><span><b>Y</b> confirm</span>
+</div>
+<script src="main.js"></script>
+</body>
+</html>
